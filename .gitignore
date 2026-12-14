@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+project_memory.json
+*_revised.txt
+*_revised.docx
