@@ -26,10 +26,3 @@ However, writing freely and instinctively inevitably leaves behind a trail of sm
   Supports stemming and stopword filtering for English (`en`), Turkish (`tr`), Italian (`it`), Spanish (`es`), French (`fr`), German (`de`), and Russian (`ru`).
 
 ---
-
-## Quick Start
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/M-Wahap-ELMALI/ProseAudit.git](https://github.com/M-Wahap-ELMALI/ProseAudit.git)
-cd ProseAudit
