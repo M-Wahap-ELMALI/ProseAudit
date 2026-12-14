@@ -26,3 +26,12 @@ However, writing freely and instinctively inevitably leaves behind a trail of sm
   Supports stemming and stopword filtering for English (`en`), Turkish (`tr`), Italian (`it`), Spanish (`es`), French (`fr`), German (`de`), and Russian (`ru`).
 
 ---
+
+## Setup & Run
+
+Install the required packages and run `test.py` (you can enter your `GEMINI_API_KEY` at startup or store it in a `.env` file):
+
+```bash
+pip install google-genai python-dotenv stopwordsiso snowballstemmer python-docx
+python test.py
+```
